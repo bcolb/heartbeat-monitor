@@ -34,12 +34,12 @@ Browser
 
 - AWS Account
 - AWS CLI configured (`aws configure`)
-- Client repository: [heartbeat-client](https://github.com/yourusername/heartbeat-client)
+- Client repository: [heartbeat-client](https://github.com/bcolb/heartbeat-client)
 
 ### 1. Clone This Repository
 ```bash
-git clone https://github.com/yourusername/heartbeat-monitor-infra.git
-cd heartbeat-monitor-infra
+git clone https://github.com/bcolb/heartbeat-monitor.git
+cd heartbeat-monitor
 ```
 
 ### 2. Set Up AWS Infrastructure
@@ -78,7 +78,7 @@ S3_BUCKET_NAME=$DASHBOARD_BUCKET ./scripts/deploy-web.sh
 
 On your devices, install the client:
 ```bash
-git clone https://github.com/yourusername/heartbeat-client.git
+git clone https://github.com/bcolb/heartbeat-client.git
 cd heartbeat-client
 python3 heartbeat.py --setup
 # Enter S3 bucket name from step 2
@@ -92,7 +92,7 @@ http://heartbeat-dashboard-yourname.s3-website-us-east-1.amazonaws.com
 
 ## Repository Structure
 ```
-heartbeat-monitor-infra/
+heartbeat-monitor/
 ├── lambda/
 │   ├── process-heartbeat/      # S3 event processor
 │   └── heartbeat-api/           # REST API
@@ -184,7 +184,7 @@ See [docs/SECURITY.md](docs/SECURITY.md) for hardening guide.
 
 ## Related Repositories
 
-- **Client:** [heartbeat-client](https://github.com/yourusername/heartbeat-client) - Device agent
+- **Client:** [heartbeat-client](https://github.com/bcolb/heartbeat-client) - Device agent
 - **Infrastructure:** This repository - AWS backend
 
 ## Contributing
